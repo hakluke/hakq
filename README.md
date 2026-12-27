@@ -1,3 +1,5 @@
+> **Note:** hakq has been replaced by [hakscale](https://github.com/hakluke/hakscale).
+
 # hakq
 A basic golang server/client for distributing shell commands to run over multiple systems.
 
